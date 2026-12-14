@@ -8,8 +8,8 @@
 > quem opera — sozinho ou com um consultor credenciado — e toda
 > decisão de compra, venda e câmbio é de quem opera.
 
-Skill para uma IA acompanhar uma carteira de investimentos e recomendar
-para onde vai cada aporte: método, regras, processo e guia de
+Skill para uma IA acompanhar uma carteira de investimentos e calcular o destino
+de cada aporte: método, regras, processo e guia de
 instalação. Este repositório guarda apenas instruções e regras — nenhum
 dado pessoal, saldo, posição ou ativo de ninguém. Os dados vivem fora
 daqui, na planilha e na memória privada de quem usa a skill.

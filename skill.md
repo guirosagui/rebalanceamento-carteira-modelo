@@ -10,7 +10,7 @@
 
 Este repositório guarda uma **skill**: o pacote transferível de método,
 regras, processo e setup que ensina uma IA a acompanhar uma carteira de
-investimentos e recomendar para onde vai cada aporte.
+investimentos e calcular o destino de cada aporte.
 
 A skill, sozinha, não é um agente. O **agente** é a IA que a executa
 quando junta quatro coisas: as instruções daqui, acesso às ferramentas
