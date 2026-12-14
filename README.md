@@ -1,5 +1,13 @@
 # Skill de Rebalanceamento de Carteira de Investimentos
 
+
+> **Aviso:** esta skill é um método de organização e cálculo, com fins
+> educacionais. Não é recomendação de investimento, consultoria ou
+> análise de valores mobiliários, e não indica produto, ativo ou
+> instituição. A estratégia e a alocação-alvo são responsabilidade de
+> quem opera — sozinho ou com um consultor credenciado — e toda
+> decisão de compra, venda e câmbio é de quem opera.
+
 Skill para uma IA acompanhar uma carteira de investimentos e recomendar
 para onde vai cada aporte: método, regras, processo e guia de
 instalação. Este repositório guarda apenas instruções e regras — nenhum
