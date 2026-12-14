@@ -1,0 +1,12 @@
+# Dados pessoais e financeiros nunca entram neste repositório
+*.xlsx
+*.xls
+*.csv
+*.ods
+*.env
+.env*
+*extrato*
+*posicao*
+*posicoes*
+*saldo*
+*carteira-real*
